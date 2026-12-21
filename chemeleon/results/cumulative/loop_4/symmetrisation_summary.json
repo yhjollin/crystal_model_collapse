@@ -1,0 +1,8 @@
+{
+  "input_dir": "/home/joley/Generative_models/chemeleon_cumulative_output/loop_4/generated_cifs_raw",
+  "output_dir": "/home/joley/Generative_models/chemeleon_cumulative_output/loop_4/generated_cifs_symm",
+  "total_cifs": 45000,
+  "symmetrised_count": 44926,
+  "fallback_raw_count": 74,
+  "symmetrisation_successful_rate": 99.84
+}

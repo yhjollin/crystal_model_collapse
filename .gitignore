@@ -39,3 +39,7 @@ Thumbs.db
 .cache/
 __pycache__/
 .ipynb_checkpoints/
+
+# Chemeleon training datasets
+/chemeleon/results/cumulative/combined_data/
+/chemeleon/results/*/loop_*/training_data/

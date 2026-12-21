@@ -1,0 +1,11 @@
+sample_1291_I4.cif
+sample_16411_I4.cif
+sample_19800_I6.cif
+sample_24428_I14.cif
+sample_28943_I15.cif
+sample_32088_I4.cif
+sample_34169_I13.cif
+sample_34279_I14.cif
+sample_34626_I12.cif
+sample_40393_I6.cif
+sample_44685_I6.cif

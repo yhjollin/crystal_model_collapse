@@ -1,0 +1,17 @@
+sample_14719_I10.cif
+sample_18662_I6.cif
+sample_1914_I19.cif
+sample_19921_I10.cif
+sample_20397_Ir10Mg4Ru2Zn.cif
+sample_23654_I4.cif
+sample_25702_I18.cif
+sample_25798_I4.cif
+sample_26215_I9.cif
+sample_28715_I4.cif
+sample_29767_Cd5I.cif
+sample_30470_I8.cif
+sample_38458_I10.cif
+sample_39700_I14.cif
+sample_41503_I4.cif
+sample_44460_Ce2In2Ni4Pr2.cif
+sample_6475_I20.cif

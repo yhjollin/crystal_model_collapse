@@ -1,0 +1,14 @@
+sample_14355_Cs3F7Pd.cif
+sample_14865_Br2Cs6N2.cif
+sample_1516_H5K4.cif
+sample_17003_Bi5Ce10Cu3I2.cif
+sample_17258_C11Pu8Si.cif
+sample_26078_B2Co3Nd10PrSn2.cif
+sample_33160_C5O11SrYb3.cif
+sample_34570_C12U8.cif
+sample_37712_Ni4Pb6Th10.cif
+sample_37778_Ga4O12Sr3Yb.cif
+sample_41903_C12LaPr7.cif
+sample_44593_B2Pb10Tm8.cif
+sample_7561_Cu5Pb5Sm10.cif
+sample_778_Ce3P3Sb9Sc3U2.cif
