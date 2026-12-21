@@ -1,0 +1,21 @@
+{
+    "gen_max_length": 1024,
+    "do_sample": true,
+    "top_k": 50,
+    "top_p": 0.95,
+    "temperature": 1.0,
+    
+    "model_ckpt_dir": "/home/joley/Generative_models/MP20_raw/MP20_raw_checkpoints/checkpoint-8500",
+   
+    "num_return_sequences": 64,
+    "max_return_attempts": 850,
+
+    "input_parquet": "/home/joley/Generative_models/notebooks/pipeline/11_pipeline_prompts.parquet",
+    "output_parquet": "/home/joley/Generative_models/MP20_raw/MP20_raw_generated_CIFs.parquet",
+    // "prompt": "<bos>\ndata_["
+
+    "num_repeats": 1,
+    "scoring_mode": "logp",
+    "target_valid_cifs": 45000
+
+}

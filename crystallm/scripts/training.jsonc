@@ -1,0 +1,82 @@
+{
+  // Data Arguments
+ 
+  "dataset_HF": "yhjollin/MP_20",
+  "pretrained_tokenizer_dir": "HF-cif-tokenizer",
+  "context_length": 1024,
+  "dataset_streaming": false,
+
+
+  // Filters
+
+  "remove_CIFs_above_context": false,
+  "remove_CIFs_with_unk": true,
+
+ 
+  // Conditionality
+  // Do NOT set "activate_conditionality"
+  // Leaving this blank ensures unconditional mode.
+  
+
+  // Model Architecture
+
+  "n_embd": 512,
+  "n_layer": 8,
+  "n_head": 8,
+  "residual_dropout": 0.1,
+  "embedding_dropout": 0.1,
+  "attention_dropout": 0.1,
+
+  
+  // Trainer Settings
+  
+  "train_batch_size": 4,
+  "eval_batch_size": 4,
+  "gradient_accumulation_steps": 4,
+  "auto_find_batch_size": false,
+
+  "learning_rate": 0.0022267142021977207,
+  "lr_scheduler_type": "cosine_with_min_lr",
+  "lr_scheduler_kwargs": {
+    "min_lr_rate": 0.001
+  },
+  "warmup_steps": 1200,
+  "adam_beta1": 0.85,
+  "adam_beta2": 0.98,
+  "grad_clip": 1.0,
+  "weight_decay": 0.060000000000000005,
+
+  
+  // Logging & Saving
+  
+  "output_dir": "/home/joley/Generative_models/Checkpoints/Best_pipeline_checkpoints",
+  "save_total_limit": 2,
+  "report_to": "wandb",
+  "wandb_project": "CrystaLLM-loop",
+  "wandb_entity": "joleylin1907-ucl",
+  "eval_strategy": "steps",
+  "eval_steps": 500,
+  "logging_steps": 100,
+  "save_strategy": "steps",
+  "max_steps": 8000,
+  "early_stopping_patience": 10,
+  "early_stopping_threshold": 0.00001,
+
+
+  // Runtime Utils
+
+  "seed": 42,
+  "data_seed": 42,
+  "load_best_model_at_end": true,
+  "metric_for_best_model": "eval_loss",
+  "greater_is_better": false,
+  "torch_compile": true,
+  "fp16": true,
+  "deepspeed_config": "_config_files/deepspeed_default.json",
+
+  //======================
+  // CodeCarbon
+  //======================
+  "codecarbon": true,
+  "tracker_project": "CrystaLLM-v2"
+}
