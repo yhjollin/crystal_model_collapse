@@ -1,0 +1,7 @@
+{
+  "total_attempts": 777,
+  "total_nan_failures": 0,
+  "total_validation_failures": 4681,
+  "total_exceptions": 0,
+  "successful_cifs": 45000
+}
