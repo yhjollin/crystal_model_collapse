@@ -22,7 +22,7 @@ The datasets associates with this study are on [Hugging_Face] (https://huggingfa
 
 ## Repository structure
 
-- `crystallm/` – Scripts and configuration files for training, generation and iterative retraining of CrystaLLM-π.
+- `crystallm/` – Scripts and configuration files for training, generation and iterative retraining of CrystaLLM-pi.
 - `chemeleon/` – Scripts and configuration files for training, generation and iterative retraining of Chemeleon-DNG.
 - `additional_experiments/` – Scripts for the hybrid, cross-model and filtered retraining experiments.
 - `analysis/` – Notebooks for analysing the results and reproducing the figures presented in the manuscript and Supplementary Information.
