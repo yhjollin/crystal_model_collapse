@@ -1,0 +1,41 @@
+# Cache
+.cache/
+cache/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model checkpoints
+checkpoints/
+*checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# Experiment tracking
+wandb/
+lightning_logs/
+runs/
+*.log
+
+# Environment
+.env
+.venv/
+venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
