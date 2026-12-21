@@ -24,6 +24,5 @@ The datasets associates with this study are on [Hugging_Face] (https://huggingfa
 
 - `crystallm/` – Scripts and configuration files for training, generation and iterative retraining of CrystaLLM-π.
 - `chemeleon/` – Scripts and configuration files for training, generation and iterative retraining of Chemeleon-DNG.
-- `evaluation/` – Scripts for evaluating validity, uniqueness, novelty, compositional diversity, symmetry diversity and perplexity.
 - `additional_experiments/` – Scripts for the hybrid, cross-model and filtered retraining experiments.
 - `analysis/` – Notebooks for analysing the results and reproducing the figures presented in the manuscript and Supplementary Information.
